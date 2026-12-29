@@ -15,9 +15,32 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "World2Heal — Your Health Journey. Our Commitment.",
+  metadataBase: new URL("https://world2heal.com"),
+  title: {
+    default: "World2Heal — Your Health Journey. Our Commitment.",
+    template: "%s | World2Heal",
+  },
   description:
     "International medical travel facilitation and patient coordination connecting Angola and Africa with healthcare options in India.",
+  openGraph: {
+    type: "website",
+    siteName: "World2Heal",
+    title: "World2Heal — Your Health Journey. Our Commitment.",
+    description:
+      "Connecting patients from Angola and Africa with healthcare options in India, with personal coordination before, during and after travel.",
+    images: [{ url: "/images/hero/hero-consultation.jpg", width: 1200, height: 630, alt: "World2Heal" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "World2Heal — Your Health Journey. Our Commitment.",
+    description:
+      "International medical travel facilitation and patient coordination connecting Angola and Africa with healthcare options in India.",
+    images: ["/images/hero/hero-consultation.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({

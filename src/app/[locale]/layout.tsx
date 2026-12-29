@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { LOCALES, type Locale } from "@/data/site";
 import { getDictionary } from "@/lib/i18n";
 import { Header } from "@/components/layout/Header";
@@ -12,6 +13,33 @@ import { CustomCursor } from "@/components/cursor/CustomCursor";
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale: rawLocale } = await params;
+  const locale: Locale = rawLocale === "en" ? "en" : "pt";
+  const isPt = locale === "pt";
+
+  return {
+    title: isPt
+      ? "World2Heal — A Sua Jornada de Saúde. O Nosso Compromisso."
+      : "World2Heal — Your Health Journey. Our Commitment.",
+    description: isPt
+      ? "Ligamos pacientes de Angola e de África a opções de cuidados de saúde na Índia, com coordenação pessoal antes, durante e após a viagem."
+      : "Connecting patients from Angola and Africa with healthcare options in India, with personal coordination before, during and after travel.",
+    alternates: {
+      canonical: `https://world2heal.com/${locale}/`,
+      languages: {
+        "pt-AO": "https://world2heal.com/pt/",
+        en: "https://world2heal.com/en/",
+        "x-default": "https://world2heal.com/pt/",
+      },
+    },
+  };
 }
 
 export default async function LocaleLayout({
