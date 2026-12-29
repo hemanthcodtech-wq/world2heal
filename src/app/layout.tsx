@@ -44,6 +44,11 @@ export const metadata: Metadata = {
   verification: {
     google: "H_XDgEroKchooXhNGj50oiVat782VXWObbikZVH1x8k",
   },
+  icons: {
+    icon: "/logo/logo.png",
+    shortcut: "/logo/logo.png",
+    apple: "/logo/logo.png",
+  },
 };
 
 export default function RootLayout({
