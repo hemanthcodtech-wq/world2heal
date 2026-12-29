@@ -1,4 +1,4 @@
-import { Mail, MapPin } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { SITE_CONFIG, type Locale } from "@/data/site";
 import { getDictionary } from "@/lib/i18n";
 import { PatientEnquiryForm } from "@/components/forms/PatientEnquiryForm";
@@ -32,12 +32,16 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
             />
             <div className="rounded-3xl bg-white p-6 border border-slate-200 space-y-4">
               <div className="flex items-center gap-3 text-sm text-[#12344B]">
-                <Mail className="h-5 w-5 text-[#FF7900]" />
-                <span>{SITE_CONFIG.contactEmail}</span>
+                <Phone className="h-5 w-5 text-[#FF7900] shrink-0" />
+                <span>{SITE_CONFIG.contactPhone}</span>
               </div>
               <div className="flex items-center gap-3 text-sm text-[#12344B]">
-                <MapPin className="h-5 w-5 text-[#159A9A]" />
-                <span>{SITE_CONFIG.corridor}</span>
+                <Mail className="h-5 w-5 text-[#FF7900] shrink-0" />
+                <span>{SITE_CONFIG.contactEmail}</span>
+              </div>
+              <div className="flex items-start gap-3 text-sm text-[#12344B]">
+                <MapPin className="h-5 w-5 text-[#159A9A] shrink-0 mt-0.5" />
+                <span>{SITE_CONFIG.indianAddress}</span>
               </div>
             </div>
           </div>

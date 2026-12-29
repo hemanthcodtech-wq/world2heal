@@ -9,12 +9,12 @@ export const SITE_CONFIG = {
     pt: "A Sua Jornada de Saúde. O Nosso Compromisso.",
     en: "Your Health Journey. Our Commitment.",
   },
-  // Configurable WhatsApp number — kept inactive until official number is confirmed by client
-  whatsappNumber: "",
-  whatsappConfigured: false,
-  // Configurable form endpoint — kept inactive until secure submission service is connected
+  whatsappNumber: "918978928740",
+  whatsappConfigured: true,
   formEndpoint: "",
   formConfigured: false,
   contactEmail: "info@world2heal.com",
+  contactPhone: "+91 8978928740",
+  indianAddress: "HIG 60, 5th Phase KPHB, Near HIG Welfare Park, 500072",
   corridor: "Angola → India",
 };
