@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# World2Heal — International Medical Tourism Website
 
-## Getting Started
+Static multi-page website for **World2Heal** (`Angola → India` medical travel facilitation & patient coordination), built with Next.js App Router (`output: "export"`), TypeScript, Tailwind CSS, GSAP, Motion, and Lenis.
 
-First, run the development server:
+## Setup & Development
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Static Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+The static export is generated in the `out/` directory and can be deployed to Hostinger, Netlify, Vercel, Cloudflare Pages, AWS S3/CloudFront, or any static web host.
 
-To learn more about Next.js, take a look at the following resources:
+To preview the static production build locally:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npx serve out
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Outstanding Client-Supplied Information
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Official World2Heal WhatsApp business number (`src/data/site.ts`)
+- Secure form submission endpoint (`src/data/site.ts`)
+- Approved hospital & specialist profiles
+- Consented patient testimonials (Section 12 hidden until supplied)
+- Final legal & medical review of policy/treatment copy

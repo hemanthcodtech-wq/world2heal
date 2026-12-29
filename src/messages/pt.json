@@ -1,0 +1,156 @@
+{
+  "nav": {
+    "home": "Início",
+    "about": "Sobre Nós",
+    "treatments": "Tratamentos",
+    "hospitals": "Hospitais",
+    "doctors": "Especialistas",
+    "services": "Os Nossos Serviços",
+    "howItWorks": "Como Funciona",
+    "whyIndia": "Porquê a Índia?",
+    "patientSupport": "Apoio ao Paciente",
+    "faq": "Perguntas Frequentes",
+    "contact": "Contacto",
+    "partner": "Parcerias",
+    "cta": "Obter Assistência Médica"
+  },
+  "hero": {
+    "badge": "Corredor Angola → Índia",
+    "headline": "A Sua Jornada de Saúde. O Nosso Compromisso.",
+    "subheadline": "Ligamos pacientes de Angola e de África a opções de cuidados de saúde na Índia, com coordenação pessoal antes, durante e após a viagem.",
+    "primaryCta": "Obter Assistência Médica",
+    "secondaryCta": "Explorar Tratamentos",
+    "scroll": "Deslizar para explorar"
+  },
+  "trust": {
+    "items": [
+      { "title": "Coordenação Personalizada", "desc": "Acompanhamento dedicado em cada etapa da viagem médica." },
+      { "title": "Informação Transparente", "desc": "Explicações claras sobre opções hospitalares e estimativas." },
+      { "title": "Apoio Internacional", "desc": "Assistência prática desde Angola até à Índia e no regresso." },
+      { "title": "Apoio Linguístico", "desc": "Assistência em português e inglês onde disponível." }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Sobre a World2Heal",
+    "title": "Coordenação humana e transparente para cuidados de saúde internacionais.",
+    "body": "A World2Heal apoia pacientes e famílias em Angola e noutros países africanos na procura de opções de tratamento na Índia. Tratamos da coordenação prática — desde o envio consentido de relatórios clínicos até à logística de viagem, alojamento e acompanhamento pós-regresso.",
+    "cta": "Sobre a World2Heal"
+  },
+  "treatmentsSection": {
+    "eyebrow": "Especialidades Médicas",
+    "title": "Tratamentos & Especialidades",
+    "subtitle": "Explore as principais áreas médicas coordenadas com hospitais selecionados na Índia.",
+    "viewAll": "Ver Todos os Tratamentos",
+    "learnMore": "Saber Mais"
+  },
+  "corridor": {
+    "eyebrow": "Ligação Internacional",
+    "title": "De Angola para a Índia, com apoio em cada quilómetro.",
+    "body": "O nosso corredor Angola–Índia foi estruturado para simplificar a viagem médica internacional, oferecendo orientação clara sobre documentação, vistos médicos, voos e receção no destino.",
+    "luanda": "Luanda, Angola",
+    "india": "Índia (Centros Médicos)"
+  },
+  "whyChoose": {
+    "eyebrow": "Porquê a World2Heal?",
+    "title": "Um serviço construído em torno da confiança e da clareza.",
+    "items": [
+      { "title": "Coordenação Personalizada", "desc": "Um ponto de contacto dedicado para orientar o paciente e a família." },
+      { "title": "Opções Hospitalares", "desc": "Encaminhamento para avaliação em hospitais selecionados na Índia." },
+      { "title": "Estimativas Claras", "desc": "Partilha transparente de estimativas fornecidas pelos hospitais." },
+      { "title": "Viagem e Alojamento", "desc": "Apoio na organização de voos, transferes e estadia." },
+      { "title": "Apoio Linguístico", "desc": "Assistência linguística coordenada onde disponível." },
+      { "title": "Seguimento Pós-Tratamento", "desc": "Coordenação de comunicação após o regresso a casa." }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "Processo Passo a Passo",
+    "title": "Como Funciona",
+    "subtitle": "Seis etapas claras desde o primeiro contacto até ao seu regresso.",
+    "cta": "Iniciar Pedido de Informação",
+    "steps": [
+      { "num": "01", "title": "Contacto Inicial", "desc": "Partilhe a sua necessidade de forma simples e sem compromisso." },
+      { "num": "02", "title": "Consentimento e Informação", "desc": "Explicamos o processo e recolhemos o seu consentimento." },
+      { "num": "03", "title": "Revisão Hospitalar", "desc": "Os hospitais selecionados analisam os documentos disponíveis." },
+      { "num": "04", "title": "Opções e Estimativa", "desc": "Apresentamos as opções médicas e estimativas de custos." },
+      { "num": "05", "title": "Viagem e Coordenação", "desc": "Apoiamos com visto médico, voos, receção e consultas." },
+      { "num": "06", "title": "Regresso e Seguimento", "desc": "Coordenamos a continuidade de informação após o regresso." }
+    ]
+  },
+  "stages": {
+    "eyebrow": "Apoio Contínuo",
+    "title": "Consigo em Cada Etapa",
+    "before": {
+      "tag": "Antes da Viagem",
+      "title": "Preparação serena e documentação organizada",
+      "desc": "Ajudamos a organizar os documentos necessários, coordenamos a carta-convite hospitalar para visto médico e apoiamos no planeamento da viagem."
+    },
+    "during": {
+      "tag": "Durante o Tratamento",
+      "title": "Receção no aeroporto e apoio local",
+      "desc": "Coordenamos a receção no aeroporto na Índia, transferes para o alojamento e orientação na chegada ao hospital."
+    },
+    "after": {
+      "tag": "Após o Tratamento",
+      "title": "Regresso acompanhado e seguimento",
+      "desc": "Apoiamos na organização dos resumos de alta e na coordenação de consultas de acompanhamento à distância quando aplicável."
+    }
+  },
+  "hospitalsSection": {
+    "eyebrow": "Rede de Cuidados",
+    "title": "Hospitais & Especialistas na Índia",
+    "body": "Trabalhamos para ligar pacientes a hospitais multidisciplinares e especialistas na Índia. Os perfis detalhados de instituições e médicos parceiros são publicados apenas após verificação formal e autorização.",
+    "cta": "Explorar Hospitais"
+  },
+  "whyIndiaSection": {
+    "eyebrow": "Destino de Saúde",
+    "title": "Porquê Considerar a Índia?",
+    "body": "A Índia dispõe de centros hospitalares modernos com departamentos internacionais dedicados, tecnologia diagnóstica avançada e equipas médicas experientes em diversas especialidades.",
+    "cta": "Saber Mais Sobre a Índia"
+  },
+  "faqSection": {
+    "eyebrow": "Esclarecimentos",
+    "title": "Perguntas Frequentes",
+    "items": [
+      { "q": "A World2Heal é um hospital ou clínica?", "a": "Não. A World2Heal é uma empresa de facilitação e coordenação não clínica de viagens médicas. Não prestamos diagnósticos, prescrições ou tratamentos médicos." },
+      { "q": "Como é feita a escolha do hospital na Índia?", "a": "Com base na especialidade necessária e nos documentos clínicos fornecidos, encaminhamos o caso para avaliação em hospitais selecionados e partilhamos as opções consigo." },
+      { "q": "Recebo uma estimativa de custos antes de viajar?", "a": "Sim. Os hospitais fornecem uma estimativa indicativa após a revisão médica, permitindo-lhe tomar uma decisão informada." },
+      { "q": "A World2Heal garante a aprovação do visto médico?", "a": "Não podemos garantir decisões de visto, que dependem exclusivamente das autoridades consulares. Apoiamos na organização da documentação e carta-convite hospitalar." },
+      { "q": "Existe apoio em português?", "a": "Sim, a nossa equipa comunica em português e inglês, e coordenamos apoio linguístico no destino onde disponível." },
+      { "q": "Como funciona o acompanhamento após o regresso a Angola?", "a": "Ajudamos a coordenar a partilha de resumos clínicos e eventuais consultas de seguimento à distância com a equipa médica." },
+      { "q": "Um familiar pode viajar comigo para a Índia?", "a": "Sim. Coordenamos o planeamento de viagem, carta-convite de acompanhante e alojamento próximo do hospital para familiares." },
+      { "q": "Que documentos preciso para iniciar o pedido?", "a": "Para começar, basta preencher o formulário de contacto inicial sem dados sensíveis. Após o seu consentimento, indicaremos quais os relatórios clínicos úteis para avaliação." },
+      { "q": "Quanto tempo demora a resposta após o envio dos relatórios?", "a": "Os prazos variam consoante a especialidade e o hospital, mas acompanhamos o processo de perto e partilhamos as atualizações consigo assim que disponíveis." },
+      { "q": "A World2Heal trata de voos e alojamento?", "a": "Sim, oferecemos apoio prático na coordenação de voos, transferes de aeroporto e opções de alojamento adequadas às necessidades do paciente e da família." }
+    ]
+  },
+  "finalCta": {
+    "title": "A Sua Jornada para Melhores Cuidados de Saúde Começa Aqui.",
+    "subtitle": "Fale com a nossa equipa de coordenação de pacientes para explorar as suas opções de saúde na Índia.",
+    "primary": "Obter Assistência Médica",
+    "whatsapp": "Contactar via WhatsApp"
+  },
+  "footer": {
+    "intro": "Facilitação e coordenação internacional de viagens médicas, ligando pacientes de Angola e África a cuidados de saúde na Índia.",
+    "quickLinks": "Links Rápidos",
+    "treatments": "Tratamentos",
+    "support": "Apoio e Legal",
+    "legal": "Informação Legal",
+    "disclaimer": "Aviso Médico: A World2Heal é uma entidade de facilitação e coordenação não clínica. Não presta aconselhamento médico, diagnóstico, prescrição ou cuidados de emergência.",
+    "copyright": "© 2026 World2Heal. Todos os direitos reservados."
+  },
+  "form": {
+    "title": "Pedido de Assistência Médica",
+    "subtitle": "Preencha os seus dados básicos. Não envie relatórios médicos ou documentos de passaporte neste formulário inicial.",
+    "fullName": "Nome Completo",
+    "country": "País de Residência",
+    "phone": "Telefone / WhatsApp",
+    "email": "Endereço de Email (Opcional)",
+    "treatment": "Tratamento de Interesse",
+    "preferredLang": "Idioma Preferido",
+    "contactMethod": "Método de Contacto Preferido",
+    "enquiry": "Breve Descrição (Sem dados clínicos sensíveis)",
+    "consent": "Li e aceito a Política de Privacidade e o Aviso de Consentimento do Paciente.",
+    "submit": "Enviar Pedido",
+    "notConnected": "Nota de Desenvolvimento: Este formulário está preparado para integração segura. Nenhum serviço de submissão está ligado neste ambiente estático."
+  }
+}

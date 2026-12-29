@@ -1,0 +1,156 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "treatments": "Treatments",
+    "hospitals": "Hospitals",
+    "doctors": "Specialists",
+    "services": "Our Services",
+    "howItWorks": "How It Works",
+    "whyIndia": "Why India?",
+    "patientSupport": "Patient Support",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "partner": "Partner With Us",
+    "cta": "Get Medical Assistance"
+  },
+  "hero": {
+    "badge": "Angola → India Corridor",
+    "headline": "Your Health Journey. Our Commitment.",
+    "subheadline": "Connecting patients from Angola and Africa with healthcare options in India, with personal coordination before, during and after travel.",
+    "primaryCta": "Get Medical Assistance",
+    "secondaryCta": "Explore Treatments",
+    "scroll": "Scroll to explore"
+  },
+  "trust": {
+    "items": [
+      { "title": "Personalised Coordination", "desc": "Dedicated guidance at every stage of your medical travel." },
+      { "title": "Transparent Information", "desc": "Clear explanations of hospital options and estimates." },
+      { "title": "International Patient Support", "desc": "Practical assistance from Angola to India and back." },
+      { "title": "Language Assistance", "desc": "Support in Portuguese and English where available." }
+    ]
+  },
+  "intro": {
+    "eyebrow": "About World2Heal",
+    "title": "Human, transparent coordination for international healthcare.",
+    "body": "World2Heal supports patients and families in Angola and across Africa in exploring healthcare options in India. We coordinate the practical aspects of international medical travel — from consented clinical report sharing to travel logistics, accommodation, and post-return follow-up.",
+    "cta": "About World2Heal"
+  },
+  "treatmentsSection": {
+    "eyebrow": "Medical Specialities",
+    "title": "Treatments & Specialities",
+    "subtitle": "Explore key medical areas coordinated with selected hospitals in India.",
+    "viewAll": "View All Treatments",
+    "learnMore": "Learn More"
+  },
+  "corridor": {
+    "eyebrow": "International Connection",
+    "title": "From Angola to India, supported at every step.",
+    "body": "Our Angola–India corridor is structured to simplify international medical travel, offering clear guidance on documentation, medical visas, flights, and arrival reception.",
+    "luanda": "Luanda, Angola",
+    "india": "India (Medical Centres)"
+  },
+  "whyChoose": {
+    "eyebrow": "Why Choose World2Heal?",
+    "title": "A service built around trust and clarity.",
+    "items": [
+      { "title": "Personalised Coordination", "desc": "A dedicated point of contact guiding patient and family." },
+      { "title": "Hospital Option Coordination", "desc": "Routing for clinical review at selected Indian hospitals." },
+      { "title": "Clear Estimates", "desc": "Transparent sharing of hospital-provided cost estimates." },
+      { "title": "Travel & Accommodation", "desc": "Support with flights, transfers, and suitable stays." },
+      { "title": "Language Assistance", "desc": "Coordinated language support where available." },
+      { "title": "Post-Treatment Follow-up", "desc": "Coordinating communication after your return home." }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "Step-by-Step Process",
+    "title": "How It Works",
+    "subtitle": "Six clear stages from initial enquiry to your return home.",
+    "cta": "Start Your Enquiry",
+    "steps": [
+      { "num": "01", "title": "Initial Enquiry", "desc": "Share your healthcare needs simply and without obligation." },
+      { "num": "02", "title": "Consent & Information", "desc": "We explain the process and record your consent." },
+      { "num": "03", "title": "Hospital Review", "desc": "Selected hospitals review your available documents." },
+      { "num": "04", "title": "Options & Estimate", "desc": "We present medical options and indicative cost estimates." },
+      { "num": "05", "title": "Travel & Coordination", "desc": "We assist with medical visa letters, flights, and appointments." },
+      { "num": "06", "title": "Return & Follow-up", "desc": "We coordinate ongoing communication after your return." }
+    ]
+  },
+  "stages": {
+    "eyebrow": "Continuous Support",
+    "title": "With You at Every Step",
+    "before": {
+      "tag": "Before Travel",
+      "title": "Calm preparation and organised documentation",
+      "desc": "We help organise required documents, coordinate hospital invitation letters for medical visas, and support travel planning."
+    },
+    "during": {
+      "tag": "During Treatment",
+      "title": "Airport reception and local assistance",
+      "desc": "We coordinate airport pickup in India, transfers to accommodation, and orientation upon arrival at the hospital."
+    },
+    "after": {
+      "tag": "After Treatment",
+      "title": "Supported return and follow-up",
+      "desc": "We assist with organising discharge summaries and coordinating remote follow-up consultations where applicable."
+    }
+  },
+  "hospitalsSection": {
+    "eyebrow": "Care Network",
+    "title": "Hospitals & Specialists in India",
+    "body": "We work to connect patients with multidisciplinary hospitals and specialists in India. Detailed partner hospital and doctor profiles are published only after formal verification and permission.",
+    "cta": "Explore Hospitals"
+  },
+  "whyIndiaSection": {
+    "eyebrow": "Healthcare Destination",
+    "title": "Why Consider India?",
+    "body": "India offers modern hospital centres with dedicated international patient departments, advanced diagnostic technology, and experienced medical teams across major specialities.",
+    "cta": "Learn More About India"
+  },
+  "faqSection": {
+    "eyebrow": "Clarity & Answers",
+    "title": "Frequently Asked Questions",
+    "items": [
+      { "q": "Is World2Heal a hospital or clinic?", "a": "No. World2Heal is a non-clinical medical travel facilitation and coordination company. We do not provide medical diagnosis, prescriptions, or treatment." },
+      { "q": "How is a hospital in India selected?", "a": "Based on the required speciality and clinical documents provided, we route your case for review at selected hospitals and share the options with you." },
+      { "q": "Do I receive a cost estimate before travelling?", "a": "Yes. Hospitals provide an indicative estimate after medical review, allowing you to make an informed decision." },
+      { "q": "Does World2Heal guarantee medical visa approval?", "a": "We cannot guarantee visa decisions, which rest solely with consular authorities. We assist with organising documentation and hospital invitation letters." },
+      { "q": "Is Portuguese language support available?", "a": "Yes, our team communicates in Portuguese and English, and we coordinate language assistance at the destination where available." },
+      { "q": "How does follow-up work after returning to Angola?", "a": "We help coordinate the sharing of clinical summaries and remote follow-up consultations with the medical team where applicable." },
+      { "q": "Can a family member travel with me to India?", "a": "Yes. We coordinate travel planning, companion invitation letters, and accommodation near the hospital for accompanying family members." },
+      { "q": "What documents do I need to start an enquiry?", "a": "To begin, simply complete the initial contact form without sensitive data. After your consent, we will guide you on which clinical reports are helpful for review." },
+      { "q": "How long does it take to receive hospital options?", "a": "Timelines vary by speciality and hospital, but we monitor the review closely and share updates with you as soon as they are available." },
+      { "q": "Does World2Heal assist with flights and accommodation?", "a": "Yes, we provide practical coordination support for flights, airport transfers, and accommodation options suited to the patient and family." }
+    ]
+  },
+  "finalCta": {
+    "title": "Your Journey to Better Healthcare Starts Here.",
+    "subtitle": "Speak with our patient coordination team to explore your healthcare options in India.",
+    "primary": "Get Medical Assistance",
+    "whatsapp": "Contact on WhatsApp"
+  },
+  "footer": {
+    "intro": "International medical travel facilitation and coordination, connecting patients from Angola and Africa with healthcare in India.",
+    "quickLinks": "Quick Links",
+    "treatments": "Treatments",
+    "support": "Support & Legal",
+    "legal": "Legal Information",
+    "disclaimer": "Medical Disclaimer: World2Heal is a non-clinical facilitation and coordination company. It does not provide medical advice, diagnosis, prescription, or emergency care.",
+    "copyright": "© 2026 World2Heal. All rights reserved."
+  },
+  "form": {
+    "title": "Medical Assistance Enquiry",
+    "subtitle": "Fill in your basic details. Please do not upload medical reports or passport documents through this initial form.",
+    "fullName": "Full Name",
+    "country": "Country of Residence",
+    "phone": "Phone / WhatsApp",
+    "email": "Email Address (Optional)",
+    "treatment": "Treatment of Interest",
+    "preferredLang": "Preferred Language",
+    "contactMethod": "Preferred Contact Method",
+    "enquiry": "Brief Non-sensitive Enquiry",
+    "consent": "I have read and accept the Privacy Policy and Patient Consent Notice.",
+    "submit": "Submit Enquiry",
+    "notConnected": "Development Notice: This form is prepared for secure integration. No submission service is connected in this static environment."
+  }
+}
