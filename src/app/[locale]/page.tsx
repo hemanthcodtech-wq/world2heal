@@ -25,6 +25,7 @@ import { TREATMENTS } from "@/data/treatments";
 import { ScrollReveal } from "@/components/animations/ScrollReveal";
 import { AngolaIndiaMap } from "@/components/animations/AngolaIndiaMap";
 import { HeroSection } from "@/components/animations/HeroSection";
+import { HomeHowItWorks } from "@/components/sections/HomeHowItWorks";
 import { FaqAccordion } from "@/components/sections/FaqAccordion";
 
 export default async function HomePage({
@@ -53,19 +54,19 @@ export default async function HomePage({
       {/* SECTION 03: TRUST & SERVICE HIGHLIGHTS */}
       <section className="border-b border-slate-200 bg-[#F5F8FA] py-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
             {dict.trust.items.map((item, idx) => {
               const icons = [HeartHandshake, ShieldCheck, Globe2, Languages];
               const Icon = icons[idx % icons.length];
               return (
                 <ScrollReveal key={idx} delay={idx * 0.08}>
-                  <div className="flex items-start gap-4 rounded-2xl bg-white p-5 shadow-sm border border-slate-100">
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#12344B]/5 text-[#FF7900]">
-                      <Icon className="h-5 w-5" />
+                  <div className="flex flex-col sm:flex-row items-start gap-2.5 sm:gap-4 rounded-2xl bg-white p-3.5 sm:p-5 shadow-sm border border-slate-100 h-full">
+                    <div className="flex h-9 w-9 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-xl bg-[#12344B]/5 text-[#FF7900]">
+                      <Icon className="h-4 w-4 sm:h-5 sm:w-5" />
                     </div>
                     <div>
-                      <h2 className="text-sm font-bold text-[#12344B]">{item.title}</h2>
-                      <p className="mt-1 text-xs leading-relaxed text-[#475569]">{item.desc}</p>
+                      <h2 className="text-xs sm:text-sm font-bold text-[#12344B]">{item.title}</h2>
+                      <p className="mt-1 text-[11px] sm:text-xs leading-relaxed text-[#475569]">{item.desc}</p>
                     </div>
                   </div>
                 </ScrollReveal>
@@ -138,14 +139,16 @@ export default async function HomePage({
             </div>
             <Link
               href={`/${locale}/treatments/`}
-              className="inline-flex items-center gap-2 rounded-full border border-[#12344B] px-6 py-2.5 text-sm font-semibold text-[#12344B] hover:bg-[#12344B] hover:text-white transition-colors shrink-0"
+              className="group inline-flex w-fit items-center gap-3 rounded-full bg-[#12344B] pl-6 pr-2.5 py-2.5 text-sm font-semibold text-white shadow-md hover:bg-[#0B2235] hover:shadow-lg transition-all shrink-0"
             >
-              {dict.treatmentsSection.viewAll}
-              <ArrowRight className="h-4 w-4" />
+              <span>{dict.treatmentsSection.viewAll}</span>
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#FF7900] text-white transition-transform duration-300 group-hover:translate-x-0.5">
+                <ArrowRight className="h-4 w-4" />
+              </span>
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
             {featuredTreatments.map((t, idx) => {
               const iconMap: Record<string, typeof Sparkles> = {
                 HeartPulse,
@@ -163,31 +166,31 @@ export default async function HomePage({
                   <Link
                     href={`/${locale}/treatments/${t.slug}/`}
                     data-cursor="explore"
-                    className="group flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg hover:border-[#FF7900]/40"
+                    className="group flex h-full flex-col justify-between overflow-hidden rounded-2xl sm:rounded-3xl border border-slate-200 bg-white shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg hover:border-[#FF7900]/40"
                   >
                     <div>
-                      <div className="relative h-40 w-full overflow-hidden bg-slate-100">
+                      <div className="relative h-28 sm:h-40 w-full overflow-hidden bg-slate-100">
                         <img
                           src={t.image || "/images/hero/hero-consultation.jpg"}
                           alt={t.title[locale]}
                           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                         />
-                        <div className="absolute bottom-3 left-3 flex h-10 w-10 items-center justify-center rounded-xl bg-white/95 text-[#12344B] shadow-md group-hover:bg-[#FF7900] group-hover:text-white transition-colors">
-                          <Icon className="h-5 w-5" />
+                        <div className="absolute bottom-2 left-2 sm:bottom-3 sm:left-3 flex h-8 w-8 sm:h-10 sm:w-10 items-center justify-center rounded-lg sm:rounded-xl bg-white/95 text-[#12344B] shadow-md group-hover:bg-[#FF7900] group-hover:text-white transition-colors">
+                          <Icon className="h-4 w-4 sm:h-5 sm:w-5" />
                         </div>
                       </div>
-                      <div className="p-6 pb-0">
-                        <h3 className="text-lg font-bold text-[#12344B] group-hover:text-[#FF7900] transition-colors">
+                      <div className="p-3.5 sm:p-6 pb-0">
+                        <h3 className="text-sm sm:text-lg font-bold text-[#12344B] group-hover:text-[#FF7900] transition-colors">
                           {t.title[locale]}
                         </h3>
-                        <p className="mt-2 text-sm leading-relaxed text-[#475569]">
+                        <p className="mt-1 sm:mt-2 text-[11px] sm:text-sm leading-relaxed text-[#475569] line-clamp-3 sm:line-clamp-none">
                           {t.shortDesc[locale]}
                         </p>
                       </div>
                     </div>
-                    <div className="p-6 pt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#159A9A] group-hover:text-[#FF7900]">
+                    <div className="p-3.5 sm:p-6 pt-3 sm:pt-4 inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-semibold text-[#159A9A] group-hover:text-[#FF7900]">
                       <span>{dict.treatmentsSection.learnMore}</span>
-                      <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                      <ArrowRight className="h-3 w-3 sm:h-3.5 sm:w-3.5 transition-transform group-hover:translate-x-1" />
                     </div>
                   </Link>
                 </ScrollReveal>
@@ -254,42 +257,15 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* SECTION 08: HOW IT WORKS (6-STEP JOURNEY) */}
-      <section className="py-20 sm:py-28 bg-[#F5F8FA]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto space-y-3 mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#159A9A]">
-              {dict.howItWorks.eyebrow}
-            </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#12344B]">
-              {dict.howItWorks.title}
-            </h2>
-            <p className="text-base text-[#475569]">{dict.howItWorks.subtitle}</p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {dict.howItWorks.steps.map((step, idx) => (
-              <ScrollReveal key={step.num} delay={idx * 0.06}>
-                <div className="relative rounded-3xl border border-slate-200 bg-white p-7 shadow-sm h-full">
-                  <span className="text-3xl font-extrabold text-[#FF7900]/25">{step.num}</span>
-                  <h3 className="mt-2 text-lg font-bold text-[#12344B]">{step.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#475569]">{step.desc}</p>
-                </div>
-              </ScrollReveal>
-            ))}
-          </div>
-
-          <div className="mt-12 text-center">
-            <Link
-              href={`/${locale}/contact/`}
-              className="inline-flex items-center gap-2 rounded-full bg-[#FF7900] px-8 py-3.5 text-sm font-semibold text-white shadow-md hover:bg-[#E56B00] transition-colors"
-            >
-              {dict.howItWorks.cta}
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
+      {/* SECTION 08: HOW IT WORKS (INTERACTIVE 6-STEP JOURNEY) */}
+      <HomeHowItWorks
+        locale={locale}
+        eyebrow={dict.howItWorks.eyebrow}
+        title={dict.howItWorks.title}
+        subtitle={dict.howItWorks.subtitle}
+        cta={dict.howItWorks.cta}
+        steps={dict.howItWorks.steps}
+      />
 
       {/* SECTION 09: WITH YOU AT EVERY STEP */}
       <section className="py-20 sm:py-28 bg-white">

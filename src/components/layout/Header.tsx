@@ -85,7 +85,7 @@ export function Header({ locale, dict }: HeaderProps) {
           <img
             src="/logo/logo.png"
             alt="World2Heal"
-            className="h-9 sm:h-10 w-auto"
+            className="h-12 sm:h-11 w-auto"
           />
         </Link>
 
@@ -257,7 +257,7 @@ export function Header({ locale, dict }: HeaderProps) {
 
           <Link
             href={`/${locale}/contact/`}
-            className="inline-flex items-center gap-2 rounded-full bg-[#FF7900] px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#E56B00] transition-all hover:shadow-md"
+            className="inline-flex items-center gap-2 rounded-full bg-[#FF7900] px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-[#FF7900]/25 hover:bg-[#E56B00] hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
           >
             {dict.nav.cta}
           </Link>

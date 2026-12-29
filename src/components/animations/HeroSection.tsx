@@ -77,7 +77,7 @@ export function HeroSection({
           ref={bgRef}
           src="/images/hero/hero-consultation.jpg"
           alt="World2Heal International Medical Consultation"
-          className="hero-bg-mask h-[112%] w-full object-cover object-center -top-[6%] relative"
+          className="hero-bg-mask h-full w-full object-cover object-[68%_22%] sm:object-[center_22%]"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#0B2235]/80 via-[#0B2235]/35 to-transparent" />
       </div>
@@ -101,7 +101,7 @@ export function HeroSection({
             <MagneticButton>
               <Link
                 href={`/${locale}/contact/`}
-                className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#FF7900] px-7 py-3.5 text-sm sm:text-base font-semibold text-white shadow-lg hover:bg-[#E56B00] transition-all"
+                className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-[#FF7900] px-7 py-3.5 text-sm sm:text-base font-semibold text-white shadow-lg shadow-[#FF7900]/30 hover:bg-[#E56B00] hover:shadow-xl hover:shadow-[#FF7900]/40 hover:-translate-y-0.5 transition-all duration-200"
               >
                 {primaryCta}
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -110,7 +110,7 @@ export function HeroSection({
             <MagneticButton>
               <Link
                 href={`/${locale}/treatments/`}
-                className="inline-flex items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-7 py-3.5 text-sm sm:text-base font-semibold text-white backdrop-blur-sm hover:bg-white/20 transition-all"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-white/35 bg-white/10 px-7 py-3.5 text-sm sm:text-base font-semibold text-white backdrop-blur-md hover:bg-white/20 hover:-translate-y-0.5 transition-all duration-200"
               >
                 {secondaryCta}
               </Link>
